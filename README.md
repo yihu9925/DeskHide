@@ -1,5 +1,7 @@
 # DeskHide —— 双击桌面空白处，隐藏桌面图标
 
+> **已合并**：从 StartGlass 1.2.0 起，DeskHide 的功能已并入 [StartGlass](https://github.com/yihu9925/StartGlass)，两个功能共用同一个系统托盘图标和开机自启项（开始菜单/系统面板透明 + 双击桌面空白处隐藏图标）。本仓库仅保留旧版源码与发布，不再单独更新，建议改用 StartGlass。
+
 <img src="assets/icon.png" width="88" align="right" alt="DeskHide">
 
 常驻托盘的极小吃内存工具：在**桌面空白处双击左键**就把所有桌面图标收起来（壁纸、Windows 小部件、壁纸引擎动画都不受影响），再双击一次恢复。
